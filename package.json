@@ -1,0 +1,1 @@
+{\n  "name": "library-management-app",\n  "version": "1.0.0",\n  "description": "A library management application",\n  "main": "server.js",\n  "scripts": {\n    "start": "node server.js"\n  },\n  "dependencies": {\n    "express": "^4.17.1",\n    "mongoose": "^5.11.15"\n  },\n  "devDependencies": {},\n  "author": "pw9tk2886c-ctrl",\n  "license": "ISC"\n}
